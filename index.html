@@ -446,7 +446,7 @@
 <body>
   <main class="shell">
     <div class="app-title-row">
-      <h1 class="app-title" id="app-title" data-images-visible="false">
+      <h1 class="app-title" id="app-title" data-images-visible="true">
         <img class="app-title-image" src="honi_world_mark.png" alt="" aria-hidden="true">
         <span>Honi's World</span>
         <img class="app-title-image" src="honi_world_mark.png" alt="" aria-hidden="true">
@@ -463,10 +463,10 @@
       </nav>
       <div class="view-toggles">
         <button class="theme-toggle reset-button" id="reset-button" type="button">기본값 초기화</button>
-        <button class="theme-toggle" id="toon-image-toggle" type="button" aria-pressed="false" aria-label="툰 이미지 표시 꺼짐">
+        <button class="theme-toggle" id="toon-image-toggle" type="button" aria-pressed="true" aria-label="툰 이미지 표시 켜짐">
           <span>툰 이미지</span>
           <span class="theme-switch" aria-hidden="true"><span class="theme-switch-knob"></span></span>
-          <span class="theme-state" id="toon-image-state">OFF</span>
+          <span class="theme-state" id="toon-image-state">ON</span>
         </button>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="true" aria-label="다크 모드 켜짐">
           <span>다크 모드</span>
@@ -482,7 +482,7 @@
           <section class="card">
             <h3>툰 능력치 입력</h3>
             <p class="card-caption">툰을 고르면 기본 별 등급이 적용됩니다. 능력 보정은 필요하면 별도로 입력하세요.</p>
-            <div class="toon-grid" id="toon-grid" data-images-visible="false" role="group" aria-label="툰 선택"></div>
+            <div class="toon-grid" id="toon-grid" data-images-visible="true" role="group" aria-label="툰 선택"></div>
             <div class="toon-profile" id="toon-profile" role="status" hidden></div>
             <div class="stat-list" id="stat-inputs"></div>
           </section>
@@ -580,7 +580,7 @@
         <input id="toon-file" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
       </div>
       <div class="db-status" id="toon-status" role="status" aria-live="polite" hidden></div>
-      <div class="table-wrap"><table class="db-table toon-table" id="toon-table" data-images-visible="false"><thead id="toon-head"></thead><tbody id="toon-body"></tbody></table></div>
+      <div class="table-wrap"><table class="db-table toon-table" id="toon-table" data-images-visible="true"><thead id="toon-head"></thead><tbody id="toon-body"></tbody></table></div>
       <p class="source-note">한글 이름: <a href="https://namu.wiki/w/Dandy%27s%20World/%ED%88%B0" target="_blank" rel="noopener noreferrer">나무위키 툰 문서</a> 및 <a href="https://namu.wiki/w/Dandy%27s%20World/%ED%88%B0/%ED%95%9C%EC%A0%95" target="_blank" rel="noopener noreferrer">한정 툰 문서</a> · 능력치와 설명 확인: 2026-12-03. 하트 수와 별 등급은 위키 표기 기준이며, 고유 능력은 계산식에 자동 반영하지 않습니다.</p>
     </section>
 
